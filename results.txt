@@ -1,0 +1,481 @@
+-----EXPERIMENT START-----
+nodes: 25000 edges: 125000
+-----DFS-----
+runtime : 5.134382247924805 s
+estimated emissions: 8.424182372174504e-06 kg CO2
+sensor: acpitz--------------
+start temp: 35.0 max temp: 42.0 change in temp: 7.0
+sensor: Composite--------------
+start temp: 34.85 max temp: 34.85 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 32.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 35.0 max temp: 35.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 32.0 max temp: 32.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 33.0 max temp: 33.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 23.0 max temp: 23.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 30.0 max temp: 30.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 39.0 max temp: 40.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 36.0 max temp: 36.0 change in temp: 0.0
+sensor: Package id 0--------------
+start temp: 36.0 max temp: 40.0 change in temp: 4.0
+sensor: Core 0--------------
+start temp: 31.0 max temp: 36.0 change in temp: 5.0
+sensor: Core 1--------------
+start temp: 32.0 max temp: 33.0 change in temp: 1.0
+sensor: Core 2--------------
+start temp: 36.0 max temp: 39.0 change in temp: 3.0
+sensor: Core 3--------------
+start temp: 36.0 max temp: 36.0 change in temp: 0.0
+sensor: Core 4--------------
+start temp: 32.0 max temp: 40.0 change in temp: 8.0
+sensor: Core 5--------------
+start temp: 31.0 max temp: 38.0 change in temp: 7.0
+sensor: iwlwifi_1--------------
+start temp: 34.0 max temp: 35.0 change in temp: 1.0
+
+-----DFS Green-----
+runtime : 3.522030830383301 s
+estimated emissions: 5.847238627936329e-06 kg CO2
+sensor: acpitz--------------
+start temp: 31.0 max temp: 38.0 change in temp: 7.0
+sensor: Composite--------------
+start temp: 33.85 max temp: 33.85 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 31.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 32.0 max temp: 33.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 32.0 max temp: 32.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 33.0 max temp: 33.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 23.0 max temp: 23.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 30.0 max temp: 30.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 36.0 max temp: 37.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 36.0 max temp: 36.0 change in temp: 0.0
+sensor: Package id 0--------------
+start temp: 36.0 max temp: 38.0 change in temp: 2.0
+sensor: Core 0--------------
+start temp: 30.0 max temp: 38.0 change in temp: 8.0
+sensor: Core 1--------------
+start temp: 31.0 max temp: 32.0 change in temp: 1.0
+sensor: Core 2--------------
+start temp: 30.0 max temp: 30.0 change in temp: 0.0
+sensor: Core 3--------------
+start temp: 30.0 max temp: 31.0 change in temp: 1.0
+sensor: Core 4--------------
+start temp: 31.0 max temp: 32.0 change in temp: 1.0
+sensor: Core 5--------------
+start temp: 30.0 max temp: 31.0 change in temp: 1.0
+sensor: iwlwifi_1--------------
+start temp: 34.0 max temp: 35.0 change in temp: 1.0
+
+-----BFS-----
+runtime : 4.471855640411377 s
+estimated emissions: 7.325057840365206e-06 kg CO2
+sensor: acpitz--------------
+start temp: 31.0 max temp: 36.0 change in temp: 5.0
+sensor: Composite--------------
+start temp: 33.85 max temp: 33.85 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 30.0 max temp: 31.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 32.0 max temp: 32.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 31.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 32.0 max temp: 32.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 23.0 max temp: 23.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 29.0 max temp: 29.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 34.0 max temp: 36.0 change in temp: 2.0
+sensor: dell_smm--------------
+start temp: 36.0 max temp: 36.0 change in temp: 0.0
+sensor: Package id 0--------------
+start temp: 34.0 max temp: 37.0 change in temp: 3.0
+sensor: Core 0--------------
+start temp: 34.0 max temp: 34.0 change in temp: 0.0
+sensor: Core 1--------------
+start temp: 31.0 max temp: 37.0 change in temp: 6.0
+sensor: Core 2--------------
+start temp: 29.0 max temp: 30.0 change in temp: 1.0
+sensor: Core 3--------------
+start temp: 30.0 max temp: 31.0 change in temp: 1.0
+sensor: Core 4--------------
+start temp: 31.0 max temp: 31.0 change in temp: 0.0
+sensor: Core 5--------------
+start temp: 29.0 max temp: 30.0 change in temp: 1.0
+sensor: iwlwifi_1--------------
+start temp: 34.0 max temp: 34.0 change in temp: 0.0
+
+-----BFS Green-----
+runtime : 3.545551300048828 s
+estimated emissions: 5.872211493125674e-06 kg CO2
+sensor: acpitz--------------
+start temp: 30.0 max temp: 35.0 change in temp: 5.0
+sensor: Composite--------------
+start temp: 32.85 max temp: 32.85 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 30.0 max temp: 30.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 30.0 max temp: 34.0 change in temp: 4.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 31.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 32.0 max temp: 32.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 23.0 max temp: 23.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 29.0 max temp: 29.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 34.0 max temp: 35.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 36.0 max temp: 36.0 change in temp: 0.0
+sensor: Package id 0--------------
+start temp: 35.0 max temp: 37.0 change in temp: 2.0
+sensor: Core 0--------------
+start temp: 36.0 max temp: 37.0 change in temp: 1.0
+sensor: Core 1--------------
+start temp: 31.0 max temp: 32.0 change in temp: 1.0
+sensor: Core 2--------------
+start temp: 29.0 max temp: 29.0 change in temp: 0.0
+sensor: Core 3--------------
+start temp: 29.0 max temp: 31.0 change in temp: 2.0
+sensor: Core 4--------------
+start temp: 30.0 max temp: 31.0 change in temp: 1.0
+sensor: Core 5--------------
+start temp: 29.0 max temp: 29.0 change in temp: 0.0
+sensor: iwlwifi_1--------------
+start temp: 33.0 max temp: 35.0 change in temp: 2.0
+nodes: 75000 edges: 375000
+-----DFS-----
+runtime : 24.064760208129883 s
+estimated emissions: 3.944028843487901e-05 kg CO2
+sensor: acpitz--------------
+start temp: 31.0 max temp: 34.0 change in temp: 3.0
+sensor: Composite--------------
+start temp: 32.85 max temp: 32.85 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 30.0 max temp: 31.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 34.0 max temp: 34.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 31.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 32.0 max temp: 32.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 23.0 max temp: 23.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 29.0 max temp: 29.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 35.0 max temp: 38.0 change in temp: 3.0
+sensor: dell_smm--------------
+start temp: 36.0 max temp: 36.0 change in temp: 0.0
+sensor: Package id 0--------------
+start temp: 32.0 max temp: 33.0 change in temp: 1.0
+sensor: Core 0--------------
+start temp: 29.0 max temp: 30.0 change in temp: 1.0
+sensor: Core 1--------------
+start temp: 31.0 max temp: 31.0 change in temp: 0.0
+sensor: Core 2--------------
+start temp: 32.0 max temp: 32.0 change in temp: 0.0
+sensor: Core 3--------------
+start temp: 29.0 max temp: 33.0 change in temp: 4.0
+sensor: Core 4--------------
+start temp: 30.0 max temp: 31.0 change in temp: 1.0
+sensor: Core 5--------------
+start temp: 29.0 max temp: 30.0 change in temp: 1.0
+sensor: iwlwifi_1--------------
+start temp: 33.0 max temp: 34.0 change in temp: 1.0
+
+-----DFS Green-----
+runtime : 18.929134845733643 s
+estimated emissions: 3.1256819835382186e-05 kg CO2
+sensor: acpitz--------------
+start temp: 30.0 max temp: 34.0 change in temp: 4.0
+sensor: Composite--------------
+start temp: 32.85 max temp: 32.85 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 30.0 max temp: 31.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 33.0 change in temp: 2.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 31.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 32.0 max temp: 32.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 23.0 max temp: 23.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 29.0 max temp: 29.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 34.0 max temp: 37.0 change in temp: 3.0
+sensor: dell_smm--------------
+start temp: 36.0 max temp: 36.0 change in temp: 0.0
+sensor: Package id 0--------------
+start temp: 33.0 max temp: 34.0 change in temp: 1.0
+sensor: Core 0--------------
+start temp: 28.0 max temp: 29.0 change in temp: 1.0
+sensor: Core 1--------------
+start temp: 29.0 max temp: 37.0 change in temp: 8.0
+sensor: Core 2--------------
+start temp: 28.0 max temp: 29.0 change in temp: 1.0
+sensor: Core 3--------------
+start temp: 31.0 max temp: 34.0 change in temp: 3.0
+sensor: Core 4--------------
+start temp: 30.0 max temp: 31.0 change in temp: 1.0
+sensor: Core 5--------------
+start temp: 29.0 max temp: 32.0 change in temp: 3.0
+sensor: iwlwifi_1--------------
+start temp: 33.0 max temp: 34.0 change in temp: 1.0
+
+-----BFS-----
+runtime : 24.774824142456055 s
+estimated emissions: 4.067254180882345e-05 kg CO2
+sensor: acpitz--------------
+start temp: 32.0 max temp: 33.0 change in temp: 1.0
+sensor: Composite--------------
+start temp: 32.85 max temp: 32.85 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 30.0 max temp: 30.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 32.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 31.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 32.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 23.0 max temp: 23.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 29.0 max temp: 29.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 34.0 max temp: 38.0 change in temp: 4.0
+sensor: dell_smm--------------
+start temp: 36.0 max temp: 36.0 change in temp: 0.0
+sensor: Package id 0--------------
+start temp: 31.0 max temp: 36.0 change in temp: 5.0
+sensor: Core 0--------------
+start temp: 28.0 max temp: 33.0 change in temp: 5.0
+sensor: Core 1--------------
+start temp: 29.0 max temp: 31.0 change in temp: 2.0
+sensor: Core 2--------------
+start temp: 28.0 max temp: 31.0 change in temp: 3.0
+sensor: Core 3--------------
+start temp: 32.0 max temp: 32.0 change in temp: 0.0
+sensor: Core 4--------------
+start temp: 29.0 max temp: 33.0 change in temp: 4.0
+sensor: Core 5--------------
+start temp: 28.0 max temp: 32.0 change in temp: 4.0
+sensor: iwlwifi_1--------------
+start temp: 34.0 max temp: 34.0 change in temp: 0.0
+
+-----BFS Green-----
+runtime : 19.422900199890137 s
+estimated emissions: 3.2226527893025455e-05 kg CO2
+sensor: acpitz--------------
+start temp: 29.0 max temp: 33.0 change in temp: 4.0
+sensor: Composite--------------
+start temp: 32.85 max temp: 32.85 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 30.0 max temp: 30.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 32.0 max temp: 33.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 30.0 max temp: 30.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 31.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 23.0 max temp: 23.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 29.0 max temp: 29.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 34.0 max temp: 37.0 change in temp: 3.0
+sensor: dell_smm--------------
+start temp: 36.0 max temp: 36.0 change in temp: 0.0
+sensor: Package id 0--------------
+start temp: 32.0 max temp: 36.0 change in temp: 4.0
+sensor: Core 0--------------
+start temp: 28.0 max temp: 34.0 change in temp: 6.0
+sensor: Core 1--------------
+start temp: 29.0 max temp: 30.0 change in temp: 1.0
+sensor: Core 2--------------
+start temp: 28.0 max temp: 31.0 change in temp: 3.0
+sensor: Core 3--------------
+start temp: 29.0 max temp: 30.0 change in temp: 1.0
+sensor: Core 4--------------
+start temp: 31.0 max temp: 33.0 change in temp: 2.0
+sensor: Core 5--------------
+start temp: 31.0 max temp: 32.0 change in temp: 1.0
+sensor: iwlwifi_1--------------
+start temp: 33.0 max temp: 34.0 change in temp: 1.0
+nodes: 150000 edges: 750000
+-----DFS-----
+runtime : 60.760045528411865 s
+estimated emissions: 0.00010068953254704365 kg CO2
+sensor: acpitz--------------
+start temp: 31.0 max temp: 33.0 change in temp: 2.0
+sensor: Composite--------------
+start temp: 32.85 max temp: 32.85 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 30.0 max temp: 31.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 32.0 max temp: 33.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 31.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 31.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 23.0 max temp: 23.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 29.0 max temp: 29.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 37.0 max temp: 41.0 change in temp: 4.0
+sensor: dell_smm--------------
+start temp: 36.0 max temp: 36.0 change in temp: 0.0
+sensor: Package id 0--------------
+start temp: 31.0 max temp: 33.0 change in temp: 2.0
+sensor: Core 0--------------
+start temp: 28.0 max temp: 32.0 change in temp: 4.0
+sensor: Core 1--------------
+start temp: 30.0 max temp: 32.0 change in temp: 2.0
+sensor: Core 2--------------
+start temp: 29.0 max temp: 30.0 change in temp: 1.0
+sensor: Core 3--------------
+start temp: 29.0 max temp: 31.0 change in temp: 2.0
+sensor: Core 4--------------
+start temp: 31.0 max temp: 32.0 change in temp: 1.0
+sensor: Core 5--------------
+start temp: 29.0 max temp: 32.0 change in temp: 3.0
+sensor: iwlwifi_1--------------
+start temp: 33.0 max temp: 34.0 change in temp: 1.0
+
+-----DFS Green-----
+runtime : 43.858333349227905 s
+estimated emissions: 7.217141006528117e-05 kg CO2
+sensor: acpitz--------------
+start temp: 30.0 max temp: 33.0 change in temp: 3.0
+sensor: Composite--------------
+start temp: 32.85 max temp: 32.85 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 30.0 max temp: 31.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 32.0 max temp: 32.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 31.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 32.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 23.0 max temp: 23.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 29.0 max temp: 29.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 35.0 max temp: 40.0 change in temp: 5.0
+sensor: dell_smm--------------
+start temp: 36.0 max temp: 36.0 change in temp: 0.0
+sensor: Package id 0--------------
+start temp: 31.0 max temp: 35.0 change in temp: 4.0
+sensor: Core 0--------------
+start temp: 28.0 max temp: 30.0 change in temp: 2.0
+sensor: Core 1--------------
+start temp: 29.0 max temp: 31.0 change in temp: 2.0
+sensor: Core 2--------------
+start temp: 29.0 max temp: 30.0 change in temp: 1.0
+sensor: Core 3--------------
+start temp: 29.0 max temp: 30.0 change in temp: 1.0
+sensor: Core 4--------------
+start temp: 31.0 max temp: 33.0 change in temp: 2.0
+sensor: Core 5--------------
+start temp: 28.0 max temp: 33.0 change in temp: 5.0
+sensor: iwlwifi_1--------------
+start temp: 33.0 max temp: 34.0 change in temp: 1.0
+
+-----BFS-----
+runtime : 62.59291934967041 s
+estimated emissions: 0.00010310374727275716 kg CO2
+sensor: acpitz--------------
+start temp: 30.0 max temp: 34.0 change in temp: 4.0
+sensor: Composite--------------
+start temp: 32.85 max temp: 32.85 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 30.0 max temp: 31.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 33.0 change in temp: 2.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 31.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 31.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 22.0 max temp: 23.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 29.0 max temp: 29.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 35.0 max temp: 40.0 change in temp: 5.0
+sensor: dell_smm--------------
+start temp: 36.0 max temp: 36.0 change in temp: 0.0
+sensor: Package id 0--------------
+start temp: 31.0 max temp: 33.0 change in temp: 2.0
+sensor: Core 0--------------
+start temp: 28.0 max temp: 31.0 change in temp: 3.0
+sensor: Core 1--------------
+start temp: 30.0 max temp: 31.0 change in temp: 1.0
+sensor: Core 2--------------
+start temp: 29.0 max temp: 31.0 change in temp: 2.0
+sensor: Core 3--------------
+start temp: 29.0 max temp: 31.0 change in temp: 2.0
+sensor: Core 4--------------
+start temp: 30.0 max temp: 33.0 change in temp: 3.0
+sensor: Core 5--------------
+start temp: 28.0 max temp: 35.0 change in temp: 7.0
+sensor: iwlwifi_1--------------
+start temp: 33.0 max temp: 34.0 change in temp: 1.0
+
+-----BFS Green-----
+runtime : 45.117286682128906 s
+estimated emissions: 7.474491600740353e-05 kg CO2
+sensor: acpitz--------------
+start temp: 30.0 max temp: 33.0 change in temp: 3.0
+sensor: Composite--------------
+start temp: 32.85 max temp: 32.85 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 30.0 max temp: 31.0 change in temp: 1.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 33.0 change in temp: 2.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 31.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 31.0 max temp: 31.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 23.0 max temp: 23.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 29.0 max temp: 29.0 change in temp: 0.0
+sensor: dell_smm--------------
+start temp: 35.0 max temp: 40.0 change in temp: 5.0
+sensor: dell_smm--------------
+start temp: 36.0 max temp: 36.0 change in temp: 0.0
+sensor: Package id 0--------------
+start temp: 32.0 max temp: 33.0 change in temp: 1.0
+sensor: Core 0--------------
+start temp: 28.0 max temp: 32.0 change in temp: 4.0
+sensor: Core 1--------------
+start temp: 30.0 max temp: 31.0 change in temp: 1.0
+sensor: Core 2--------------
+start temp: 28.0 max temp: 33.0 change in temp: 5.0
+sensor: Core 3--------------
+start temp: 29.0 max temp: 30.0 change in temp: 1.0
+sensor: Core 4--------------
+start temp: 30.0 max temp: 32.0 change in temp: 2.0
+sensor: Core 5--------------
+start temp: 32.0 max temp: 33.0 change in temp: 1.0
+sensor: iwlwifi_1--------------
+start temp: 33.0 max temp: 33.0 change in temp: 0.0
